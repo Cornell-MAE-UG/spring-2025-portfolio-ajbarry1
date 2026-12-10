@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Engineering Responsibility in the Boeing 737 MAX Case"
+title: "Engineering Ethics Assignment"
 permalink: /projects/mae4300-ethics-essay/
 image: "data:image/svg+xml,%3Csvg%20xmlns=%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox=%270%200%20160%2090%27%3E%3Crect%20width=%27160%27%20height=%2790%27%20fill=%27%23edf0f3%27%2F%3E%3Cpath%20d=%27M61%2020h38v50H61zM68%2033h24M68%2044h24M68%2055h18%27%20fill=%27white%27%20stroke=%27%23405060%27%20stroke-width=%272%27%2F%3E%3C%2Fsvg%3E"
 ---
